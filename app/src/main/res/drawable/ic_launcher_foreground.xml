@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top cluster of glossy bubbles inside 66dp safe zone -->
+    <!-- Orange bubble -->
+    <path
+        android:fillColor="#FF8F1F"
+        android:pathData="M31,34m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0" />
+    <path
+        android:fillColor="#77FFE0A3"
+        android:pathData="M26,31 C29,29 33,31 36,30 C34,33 29,34 26,33 Z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M28,28.5m-2.1,0a2.1,2.1 0,1 1,4.2 0a2.1,2.1 0,1 1,-4.2 0" />
+
+    <!-- Pink bubble -->
+    <path
+        android:fillColor="#FF3FA4"
+        android:pathData="M48,34m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0" />
+    <path
+        android:fillColor="#77FFC2E2"
+        android:pathData="M43,32 C46,30 50,32 53,30.5 C51,33.5 46,35 43,33.5 Z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M45,28.5m-2.1,0a2.1,2.1 0,1 1,4.2 0a2.1,2.1 0,1 1,-4.2 0" />
+
+    <!-- Emerald green bubble -->
+    <path
+        android:fillColor="#18D62C"
+        android:pathData="M65,34m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0" />
+    <path
+        android:fillColor="#77B6FFB0"
+        android:pathData="M60,32 C63,30 67,32 70,30.5 C68,33.5 63,35 60,33.5 Z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M62,28.5m-2.1,0a2.1,2.1 0,1 1,4.2 0a2.1,2.1 0,1 1,-4.2 0" />
+
+    <!-- Second row left lime bubble -->
+    <path
+        android:fillColor="#DCEB18"
+        android:pathData="M39.5,48.5m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0" />
+    <path
+        android:fillColor="#BBFFFFFF"
+        android:pathData="M36.5,44m-1.8,0a1.8,1.8 0,1 1,3.6 0a1.8,1.8 0,1 1,-3.6 0" />
+
+    <!-- Dotted aim trail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,49m-1.6,0a1.6,1.6 0,1 1,3.2 0a1.6,1.6 0,1 1,-3.2 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53.5,53.5m-1.8,0a1.8,1.8 0,1 1,3.6 0a1.8,1.8 0,1 1,-3.6 0" />
+
+    <!-- Launched glowing orange-gold orb -->
+    <path
+        android:fillColor="#55FFAE00"
+        android:pathData="M60.5,60.5m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#FF8C1A"
+        android:pathData="M60.5,60.5m-7.8,0a7.8,7.8 0,1 1,15.6 0a7.8,7.8 0,1 1,-15.6 0" />
+    <path
+        android:fillColor="#88FFE39E"
+        android:pathData="M55,59 C58,57 62,59 65.5,57.5 C64,61 59,62.5 55.5,61 Z" />
+    <path
+        android:fillColor="#DDFFFFFF"
+        android:pathData="M57.5,56m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Angled Dark-and-Gold Cannon Barrel (bottom right) -->
+    <path
+        android:fillColor="#2C2733"
+        android:strokeColor="#14111A"
+        android:strokeWidth="1.5"
+        android:pathData="M64,71 L74,61 L85,73 C88,77 86,84 80,86 C74,88 68,85 65,80 Z" />
+    <!-- Cannon Rim -->
+    <path
+        android:fillColor="#5B5368"
+        android:strokeColor="#1E1A24"
+        android:strokeWidth="1.2"
+        android:pathData="M62,70 L73,59 L77,63 L66,74 Z" />
+    <!-- Gold belly band + Cyan orb window -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M75.5,76.5m-7.8,0a7.8,7.8 0,1 1,15.6 0a7.8,7.8 0,1 1,-15.6 0" />
+    <path
+        android:fillColor="#00A8FF"
+        android:pathData="M75.5,76.5m-5.8,0a5.8,5.8 0,1 1,11.6 0a5.8,5.8 0,1 1,-11.6 0" />
+    <path
+        android:fillColor="#99B8F4FF"
+        android:pathData="M71.5,75.5 C74,73.5 77.5,75.5 79.5,74 C78.5,77 74.5,78 71.8,77 Z" />
+</vector>

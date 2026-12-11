@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Bubble Shooter</string>
+    <string name="title_bubble">BUBBLE</string>
+    <string name="title_shooter">Shooter</string>
+    <string name="cd_play_game">Play Bubble Shooter</string>
+    <string name="levels_title">Levels</string>
+    <string name="world_cosmic_night">Cosmic Night</string>
+    <string name="world_sunny_meadow">Sunny Meadow</string>
+    <string name="cd_back_to_title">Back to Title</string>
+    <string name="cd_pause_game">Pause Game</string>
+    <string name="cd_resume_game">Resume Game</string>
+    <string name="cd_swap_bubble">Swap Bubble</string>
+    <string name="cd_booster_bomb">Dynamite Bomb Booster</string>
+    <string name="cd_booster_aim">Precision Aim Booster</string>
+    <string name="cd_booster_fireball">Lava Fireball Booster</string>
+    <string name="cd_sound_toggle">Toggle Sound</string>
+    <string name="cd_home_button">Return Home</string>
+    <string name="cd_next_level_button">Next Level</string>
+    <string name="cd_retry_level_button">Retry Level</string>
+    <string name="modal_you_win">YOU WIN!</string>
+    <string name="modal_you_lose">YOU LOSE!</string>
+    <string name="modal_paused">PAUSED</string>
+    <string name="label_your_score">YOUR SCORE</string>
+    <string name="label_level_format">LEVEL %1$d</string>
+    <string name="label_shots_format">%1$d SHOTS</string>
+    <string name="label_resume">RESUME</string>
+    <string name="label_restart">RESTART</string>
+    <string name="label_levels">LEVELS</string>
+    <string name="label_sound_on">SOUND: ON</string>
+    <string name="label_sound_off">SOUND: OFF</string>
+    <string name="label_all_levels_cleared">MASTER CLEAR!</string>
+    <string name="hint_drag_to_aim">Drag to aim, release to shoot</string>
+    <string name="hint_locked_level">Beat previous level to unlock</string>
+</resources>
